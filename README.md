@@ -15,8 +15,8 @@ Wise Men, Flight to Egypt, and Jesus and the Temple. No headset? It plays on the
 
 ## Install
 
-**The easy way:** download **[King of Kings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/King.of.Kings.VR.Installer.exe)**,
-double-click it and press **INSTALL**.
+**The easy way:** download **[King of Kings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/King.of.Kings.VR.Installer.exe)**
+and double-click it. In the row of games, go right to the December 25 present, press **UNWRAP IT**, then **INSTALL**.
 
 Or by hand: download `King-of-Kings-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/King-of-Kings-VR/releases/latest),
 unzip it, and double-click `Setup.bat`. Setup installs the game for you (no administrator) and looks for your cartridge
