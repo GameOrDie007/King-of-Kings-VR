@@ -3,7 +3,8 @@
 ![King of Kings VR](docs/images/header.jpg)
 
 King of Kings: The Early Years, Wisdom Tree's 1991 NES game, fully decompiled and rebuilt in C, then brought into VR by
-Game Or Die. The level stands in front of you, on its own ground and under its own sky. All three adventures are here: The
+Game Or Die. The level stands in front of you, on its own ground and under its own sky, and it
+goes on past the edges of the old TV picture on both sides. All three adventures are here: The
 Wise Men, Flight to Egypt, and Jesus and the Temple. No headset? It plays on the monitor too.
 
 ## What you need
