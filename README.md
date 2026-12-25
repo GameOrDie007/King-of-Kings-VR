@@ -15,7 +15,10 @@ Wise Men, Flight to Egypt, and Jesus and the Temple. No headset? It plays on the
 
 ## Install
 
-Download `King-of-Kings-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/King-of-Kings-VR/releases/latest),
+**The easy way:** download **[King of Kings VR Installer.exe](https://github.com/GameOrDie007/Game-Or-Die-Installer/releases/latest/download/King.of.Kings.VR.Installer.exe)**,
+double-click it and press **INSTALL**.
+
+Or by hand: download `King-of-Kings-VR-1.0-PCVR.zip` from the [latest release](https://github.com/GameOrDie007/King-of-Kings-VR/releases/latest),
 unzip it, and double-click `Setup.bat`. Setup installs the game for you (no administrator) and looks for your cartridge
 image in the usual places: your Desktop, Documents and Downloads (OneDrive too), LaunchBox, RetroBat, RetroArch, and the
 Games and ROMs folders on each drive. If it does not find it, drag the file onto the window. It makes a desktop shortcut
